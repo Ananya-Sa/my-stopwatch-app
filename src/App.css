@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+.stopwatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+  width: 500px;
+  background-color: #c4c4c4;
+  font-family: Arial, sans-serif;
+  margin-left: 800px;
+}
+
+
+.time-display {
+  font-size: 58px;
+  margin-bottom: 20px;
+  font-family: serif;
+}
+
+.controls button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bfff1;
+  color: rgb(18, 18, 18);
+}
+
+.controls button:disabled {
+  background-color: #fff8f8;
+  cursor: not-allowed;
+}
